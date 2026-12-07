@@ -8,6 +8,7 @@ import Education from '../../content/education.json';
 import Projects from '../../content/projects.json';
 import Galleries from '../../content/galleries.json';
 import { PhotoGrid } from '../gallery/PhotoGrid';
+import { TravelMap } from '../gallery/TravelMap';
 import { PaperDialog } from './PaperDialog';
 import Publications from '../../content/publications.json';
 import { serifFamily, sansFamily } from '../theme/Themes';
@@ -608,7 +609,7 @@ const SECTIONS = [
   { id: 'about', label: Profile.about.heading },
   { id: 'education', label: Education.heading },
   { id: 'research', label: Publications.heading },
-  { id: 'code', label: 'Projects' },
+  { id: 'code', label: Projects.heading },
   { id: 'life', label: 'Life' },
 ];
 
@@ -841,6 +842,11 @@ export const AcademicContent = () => {
               <Typography component="p" className={classes.timelineText}>
                 {item.degree}
               </Typography>
+              {item.note && (
+                <Typography component="p" className={classes.timelineText}>
+                  {item.note}
+                </Typography>
+              )}
             </div>
           ))}
         </section>
@@ -901,6 +907,24 @@ export const AcademicContent = () => {
               </button>
             </div>
           ))}
+
+          {Publications.workInProgress && Publications.workInProgress.length > 0 && (
+            <>
+              <Typography component="h3" className={classes.subTitle}>
+                {Publications.workInProgressHeading}
+              </Typography>
+              {Publications.workInProgress.map((paper) => (
+                <div className={`${classes.card} ${classes.plainCard}`} key={paper.title}>
+                  <Typography component="p" className={classes.timelineTitle}>
+                    {paper.title}
+                  </Typography>
+                  <Typography component="p" className={classes.paperMeta}>
+                    {paper.coauthors}
+                  </Typography>
+                </div>
+              ))}
+            </>
+          )}
         </section>
 
         {/* Projects */}
@@ -949,7 +973,11 @@ export const AcademicContent = () => {
                 <Typography component="p" className={classes.galleryIntro}>
                   {gallery.blurb}
                 </Typography>
-                <PhotoGrid gallery={gallery.id} photos={gallery.photos} label={gallery.title} />
+                {gallery.id === 'travel' ? (
+                  <TravelMap />
+                ) : (
+                  <PhotoGrid gallery={gallery.id} photos={gallery.photos} label={gallery.title} />
+                )}
               </div>
             </React.Fragment>
           ))}

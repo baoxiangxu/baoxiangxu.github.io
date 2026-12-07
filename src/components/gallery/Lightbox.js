@@ -154,6 +154,7 @@ export const Lightbox = ({ photos, index, onClose, onNavigate }) => {
       <figure className={classes.figure} onClick={(e) => e.stopPropagation()}>
         <img className={classes.image} src={photo.large} alt={photo.alt} />
         <figcaption className={classes.caption}>
+          {photo.caption ? `${photo.caption} · ` : ''}
           {index + 1} / {photos.length}
         </figcaption>
       </figure>

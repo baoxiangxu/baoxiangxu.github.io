@@ -3,18 +3,19 @@
   "items": [
     {
       "institution": "Arizona State University",
-      "period": "2025 – present",
-      "degree": "M.S. Economics"
-    },
-    {
-      "institution": "Hunan University of Finance and Economics",
-      "period": "2019 – 2022",
-      "degree": "B.S. Computer Science (second major)"
+      "period": "2025 – 2026",
+      "degree": "M.S. Economics",
+      "note": "Graduated with Distinction"
     },
     {
       "institution": "Hunan University of Finance and Economics",
       "period": "2018 – 2022",
-      "degree": "B.A. International Economics and Trade (first major)"
+      "degree": "B.Econ. International Economics and Trade"
+    },
+    {
+      "institution": "Hunan University of Finance and Economics",
+      "period": "2019 – 2022",
+      "degree": "B.Eng. Computer Science and Technology (second degree)"
     }
   ]
 }

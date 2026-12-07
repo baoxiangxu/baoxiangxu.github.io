@@ -1,0 +1,438 @@
+{
+  "china": [
+    "Beijing",
+    "Shandong",
+    "Hunan",
+    "Hong Kong",
+    "Tianjin",
+    "Guangdong",
+    "Hebei",
+    "Inner Mongolia",
+    "Yunnan",
+    "Henan",
+    "Hubei"
+  ],
+  "usa": [
+    "Arizona",
+    "Nevada",
+    "California",
+    "Illinois",
+    "Wisconsin"
+  ],
+  "countries": [
+    "Nepal"
+  ],
+  "places": [
+    {
+      "name": "Forbidden City, Beijing",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.397,
+      "lat": 39.918,
+      "photos": [
+        "travel-02"
+      ]
+    },
+    {
+      "name": "National Library of China, Beijing",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.322,
+      "lat": 39.943,
+      "photos": [
+        "travel-01",
+        "travel-15"
+      ]
+    },
+    {
+      "name": "Fragrant Hills, Beijing",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.192,
+      "lat": 39.995,
+      "photos": [
+        "travel-03"
+      ]
+    },
+    {
+      "name": "National Zoological Museum, Beijing",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.386,
+      "lat": 40.007,
+      "photos": [
+        "travel-04"
+      ]
+    },
+    {
+      "name": "Swayambhunath, Kathmandu",
+      "country": "Nepal",
+      "area": "Kathmandu",
+      "lon": 85.29,
+      "lat": 27.715,
+      "photos": [
+        "travel-08",
+        "map-001",
+        "map-003",
+        "map-004",
+        "map-066",
+        "map-067",
+        "travel-06",
+        "travel-07",
+        "travel-09"
+      ]
+    },
+    {
+      "name": "Victoria Harbour, Hong Kong",
+      "country": "China",
+      "region": "Hong Kong",
+      "area": "Hong Kong",
+      "lon": 114.169,
+      "lat": 22.293,
+      "photos": [
+        "travel-13",
+        "travel-14",
+        "travel-12"
+      ]
+    },
+    {
+      "name": "Qingdao",
+      "country": "China",
+      "region": "Shandong",
+      "area": "Qingdao",
+      "lon": 120.383,
+      "lat": 36.067,
+      "photos": [
+        "travel-16",
+        "travel-17",
+        "map-005",
+        "map-006",
+        "map-071",
+        "travel-10",
+        "travel-11"
+      ]
+    },
+    {
+      "name": "Bookshop, Kathmandu",
+      "country": "Nepal",
+      "area": "Kathmandu",
+      "lon": 85.312,
+      "lat": 27.714,
+      "photos": [
+        "travel-05",
+        "map-068"
+      ]
+    },
+    {
+      "name": "Qianmen, Beijing",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.392,
+      "lat": 39.897,
+      "photos": [
+        "map-007",
+        "map-009",
+        "map-010"
+      ]
+    },
+    {
+      "name": "Beijing sunset",
+      "country": "China",
+      "region": "Beijing",
+      "area": "Beijing",
+      "lon": 116.32,
+      "lat": 39.785,
+      "photos": [
+        "map-011"
+      ]
+    },
+    {
+      "name": "Tianjin",
+      "country": "China",
+      "region": "Tianjin",
+      "area": "Tianjin",
+      "lon": 117.154,
+      "lat": 39.118,
+      "photos": [
+        "map-105"
+      ]
+    },
+    {
+      "name": "Sacred Heart Cathedral, Guangzhou",
+      "country": "China",
+      "region": "Guangdong",
+      "area": "Guangzhou",
+      "lon": 113.255,
+      "lat": 23.117,
+      "photos": [
+        "map-013",
+        "map-077"
+      ]
+    },
+    {
+      "name": "Guangzhou",
+      "country": "China",
+      "region": "Guangdong",
+      "area": "Guangzhou",
+      "lon": 113.262,
+      "lat": 23.124,
+      "photos": [
+        "map-014",
+        "map-078",
+        "map-079"
+      ]
+    },
+    {
+      "name": "Shenzhen",
+      "country": "China",
+      "region": "Guangdong",
+      "area": "Shenzhen",
+      "lon": 114.081,
+      "lat": 22.547,
+      "photos": [
+        "map-073",
+        "map-075"
+      ]
+    },
+    {
+      "name": "Tempe, Arizona",
+      "country": "United States of America",
+      "region": "Arizona",
+      "area": "Phoenix area",
+      "lon": -111.94,
+      "lat": 33.425,
+      "photos": [
+        "map-041",
+        "map-042",
+        "map-043",
+        "map-044",
+        "map-045",
+        "map-046",
+        "map-047",
+        "map-048",
+        "map-050",
+        "map-051",
+        "map-052",
+        "map-053",
+        "map-054",
+        "map-056",
+        "map-099",
+        "map-101",
+        "map-104",
+        "map-119",
+        "map-131",
+        "map-132",
+        "map-133",
+        "map-134",
+        "map-135",
+        "map-136",
+        "map-137",
+        "map-138"
+      ]
+    },
+    {
+      "name": "Arizona State University",
+      "country": "United States of America",
+      "region": "Arizona",
+      "area": "Phoenix area",
+      "lon": -111.935,
+      "lat": 33.42,
+      "photos": [
+        "map-062",
+        "map-143",
+        "map-128",
+        "map-129",
+        "map-130",
+        "map-145"
+      ]
+    },
+    {
+      "name": "Superstition Mountains",
+      "country": "United States of America",
+      "region": "Arizona",
+      "area": "Phoenix area",
+      "lon": -111.444,
+      "lat": 33.453,
+      "photos": [
+        "map-058"
+      ]
+    },
+    {
+      "name": "Las Vegas",
+      "country": "United States of America",
+      "region": "Nevada",
+      "area": "Las Vegas area",
+      "lon": -115.17,
+      "lat": 36.122,
+      "photos": [
+        "map-016",
+        "map-017",
+        "map-082",
+        "map-084"
+      ]
+    },
+    {
+      "name": "Hoover Dam",
+      "country": "United States of America",
+      "region": "Nevada",
+      "area": "Las Vegas area",
+      "lon": -114.744,
+      "lat": 36.014,
+      "photos": [
+        "map-015",
+        "map-081"
+      ]
+    },
+    {
+      "name": "San Francisco International Airport",
+      "country": "United States of America",
+      "region": "California",
+      "area": "San Francisco",
+      "lon": -122.389,
+      "lat": 37.618,
+      "photos": [
+        "map-102",
+        "map-103"
+      ]
+    },
+    {
+      "name": "Downtown Chicago",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.624,
+      "lat": 41.888,
+      "photos": [
+        "map-018",
+        "map-019",
+        "map-021",
+        "map-117"
+      ]
+    },
+    {
+      "name": "Sunset drive, Chicago to Milwaukee",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.834,
+      "lat": 42.146,
+      "photos": [
+        "map-020",
+        "map-139",
+        "map-140",
+        "map-141",
+        "map-142"
+      ]
+    },
+    {
+      "name": "Chinatown, Chicago",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.632,
+      "lat": 41.852,
+      "photos": [
+        "map-089",
+        "map-120",
+        "map-121",
+        "map-122",
+        "map-123",
+        "map-124",
+        "map-125",
+        "map-126",
+        "map-127"
+      ]
+    },
+    {
+      "name": "O'Hare Airport, Chicago",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.901,
+      "lat": 41.976,
+      "photos": [
+        "map-088"
+      ]
+    },
+    {
+      "name": "University of Chicago",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.599,
+      "lat": 41.789,
+      "photos": [
+        "map-022",
+        "map-023",
+        "map-024",
+        "map-025",
+        "map-026",
+        "map-027",
+        "map-091",
+        "map-092",
+        "map-108",
+        "map-109",
+        "map-110",
+        "map-111",
+        "map-112",
+        "map-113",
+        "map-114",
+        "map-115",
+        "map-116",
+        "map-118"
+      ]
+    },
+    {
+      "name": "Northwestern University, Evanston",
+      "country": "United States of America",
+      "region": "Illinois",
+      "area": "Chicago area",
+      "lon": -87.675,
+      "lat": 42.056,
+      "photos": [
+        "map-028",
+        "map-029",
+        "map-030",
+        "map-031",
+        "map-032",
+        "map-093",
+        "map-106",
+        "map-107",
+        "map-087"
+      ]
+    },
+    {
+      "name": "Marquette University, Milwaukee",
+      "country": "United States of America",
+      "region": "Wisconsin",
+      "area": "Milwaukee",
+      "lon": -87.927,
+      "lat": 43.038,
+      "photos": [
+        "map-033",
+        "map-034",
+        "map-095",
+        "map-096"
+      ]
+    },
+    {
+      "name": "Madison, Wisconsin",
+      "country": "United States of America",
+      "region": "Wisconsin",
+      "area": "Madison",
+      "lon": -89.392,
+      "lat": 43.075,
+      "photos": [
+        "map-035",
+        "map-037",
+        "map-039",
+        "map-040"
+      ]
+    }
+  ]
+}

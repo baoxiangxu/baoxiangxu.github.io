@@ -10,6 +10,7 @@ the normal way to update the site — no component code needs to change.
 | `publications.json` | Papers: title, coauthors, journal, year, link, abstract, figure, tags |
 | `projects.json` | Project cards |
 | `galleries.json` | Food / Travel gallery headings, blurbs and photo lists |
+| `travel.json` | Places lit up on the travel map (China by province, U.S. by state, other countries by name) |
 | `theme.json` | Brand colours |
 
 Files that are replaced rather than edited (CV, downloads, paper figures) live
